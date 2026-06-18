@@ -3,10 +3,8 @@
 // Returns a clean array of player objects.
 
 const ESPN_URLS = [
-  // US Open 2026 — ESPN assigns event IDs; we try known patterns + the general leaderboard
-  "https://site.api.espn.com/apis/site/v2/sports/golf/leaderboard?league=pga&event=401580340",
-  "https://site.api.espn.com/apis/site/v2/sports/golf/leaderboard?league=pga&event=401353230",
-  "https://site.api.espn.com/apis/site/v2/sports/golf/leaderboard?league=pga",
+  "https://site.api.espn.com/apis/site/v2/sports/golf/leaderboard?league=pga&event=401811952",
+];
 ];
 
 exports.handler = async function () {
